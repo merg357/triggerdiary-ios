@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.triggerdiary",
+  "appName": "TriggerDiary",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
