@@ -149,7 +149,7 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
 <header class="appbar"><div class="row">
   <div class="mark"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="#0B1017" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h16l-1.6 4.6A3 3 0 0 1 15.6 20H8.4a3 3 0 0 1-2.8-2.4L4 13Z"/><path d="M12 10c0-2.5 1.8-4.5 5-5-.3 3.2-2 5-5 5Z"/><path d="M12 10c0 1-.4 2-1 2.6"/></svg></div>
   <div><div class="t">Trigger<span>Diary</span></div><div class="sub">Food &amp; symptom diary</div></div>
-  <button class="pro-pill" id="pro-pill">Free</button>
+  <button class="pro-pill" id="pro-pill">FULL</button>
 </div></header>
 
 <main class="wrap">
@@ -169,22 +169,22 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
   </div>
 
   <div class="card">
-    <h3>Free and Pro, in plain words</h3>
+    <h3>Everything is included, in plain words</h3>
     <div class="split">
-      <div class="col"><h4>Free — forever</h4><ul>
+      <div class="col"><h4>The diary</h4><ul>
         <li>Full diary: meals, drinks, meds, symptoms, notes</li>
         <li>Severity 1–5 on every symptom</li>
         <li>Your own quick-add foods &amp; symptoms</li>
         <li>Day-by-day timeline, edit anything</li>
       </ul></div>
-      <div class="col pro"><h4>Pro — $0.99, once</h4><ul>
+      <div class="col pro"><h4>Also included</h4><ul>
         <li>Trigger patterns: which foods came before which symptoms</li>
         <li>30-day trends &amp; severity averages</li>
         <li>Export your diary (CSV + backup file)</li>
-        <li>No subscription. No renewal. Ever.</li>
+        <li>No subscription. No in-app purchases. Ever.</li>
       </ul></div>
     </div>
-    <p class="small muted" style="margin-top:12px">The diary itself is never paywalled. Pro only adds the pattern-finding and the export — the two things subscription apps charge rent for.</p>
+    <p class="small muted" style="margin-top:12px">Nothing is paywalled. Pattern-finding and export — the two things subscription apps charge rent for — are included in the purchase price.</p>
   </div>
 
   <div class="card">
@@ -194,7 +194,7 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
       <li><b>Log how you feel.</b> When a symptom shows up, log it with a severity from 1 (barely) to 5 (severe) — and the time it started, not the time you remembered.</li>
       <li><b>Log meds and notes too.</b> Medication, stress, a bad night — anything that might matter goes in as a med entry or a note.</li>
       <li><b>Keep it up for a week or two.</b> Patterns need repeats. A food has to show up a few times before the diary can say anything honest about it.</li>
-      <li><b>Open Patterns (Pro).</b> See which foods most often came in the hours before each symptom — then take that list to a qualified clinician or dietitian.</li>
+      <li><b>Open Patterns.</b> See which foods most often came in the hours before each symptom — then take that list to a qualified clinician or dietitian.</li>
     </ol>
   </div>
 
@@ -202,7 +202,7 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
 
   <button class="btn" id="home-start">Start today&rsquo;s diary</button>
   <div style="height:10px"></div>
-  <button class="btn ghost" id="home-pro">See what Pro adds</button>
+  <button class="btn ghost" id="home-pro">What&rsquo;s included</button>
   <p class="tiny muted" id="home-stats" style="text-align:center;margin-top:16px"></p>
 </section>
 
@@ -282,10 +282,7 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
   <p class="muted small">Which foods in your log most often came in the hours before a symptom.</p>
 
   <div class="lock" id="pat-lock" style="display:none">
-    <h3 style="font-size:16px;margin-bottom:6px">Patterns is the Pro feature</h3>
-    <p class="small muted">This is the part subscription diaries charge rent for: the app lines up every meal against every symptom and counts which foods came first, how often, and how the last 30 days trend. Here it is a $0.99 one-time unlock — no subscription, and your free diary keeps working in full either way.</p>
-    <div style="height:12px"></div>
-    <button class="btn sm" id="pat-lock-pro" style="width:auto;padding-left:22px;padding-right:22px">See Pro — $0.99 once</button>
+    <button class="btn sm" id="pat-lock-pro" style="display:none"></button>
   </div>
 
   <div id="pat-body">
@@ -307,30 +304,26 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
 <!-- ============ PRO ============ -->
 <section class="view" id="view-pro">
   <button class="backbar" data-back><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg><span class="back-label">More</span></button>
-  <h2 style="font-size:22px;margin:2px 0 4px">TriggerDiary Pro</h2>
+  <h2 style="font-size:22px;margin:2px 0 4px">What&rsquo;s included</h2>
   <div class="statecard" id="pro-state-card">
-    <div class="big" id="pro-state-title">Free version</div>
-    <p class="muted small" id="pro-state-sub">The full diary is free. Pro adds pattern-finding and export.</p>
+    <div class="big" id="pro-state-title">Everything is included</div>
+    <p class="muted small" id="pro-state-sub">Patterns, trends and export are all included in this paid edition.</p>
   </div>
   <div class="card">
-    <h3>What Pro adds</h3>
+    <h3>What&rsquo;s included</h3>
     <ul style="list-style:none" class="muted">
       <li style="padding:4px 0">✓&nbsp; <b style="color:var(--text)">Trigger patterns</b> — every food lined up against every symptom, over 6 / 12 / 24-hour windows</li>
       <li style="padding:4px 0">✓&nbsp; <b style="color:var(--text)">30-day trends</b> — symptom counts and average severity</li>
       <li style="padding:4px 0">✓&nbsp; <b style="color:var(--text)">Export</b> — your whole diary as CSV, plus a backup file you keep</li>
     </ul>
-    <h3 style="margin-top:16px">What Pro never changes</h3>
+    <h3 style="margin-top:16px">Always true</h3>
     <ul style="list-style:none" class="muted">
-      <li style="padding:4px 0">✓&nbsp; Logging stays free and unlimited — nothing you could do yesterday gets paywalled</li>
-      <li style="padding:4px 0">✓&nbsp; No account, no cloud, no ads — Pro works fully offline</li>
+      <li style="padding:4px 0">✓&nbsp; Logging is unlimited — nothing is paywalled</li>
+      <li style="padding:4px 0">✓&nbsp; No account, no cloud, no ads — works fully offline</li>
       <li style="padding:4px 0">✓&nbsp; Still no diagnosis and no medical advice — patterns only</li>
     </ul>
   </div>
-  <p style="text-align:center;font-family:'Sora';font-weight:800;font-size:19px" id="pro-price-line">$0.99 — one time. No subscription.</p>
-  <div style="height:10px"></div>
-  <button class="btn" id="pro-buy">Unlock Pro</button>
-  <div style="height:10px"></div>
-  <button class="btn ghost" id="pro-restore">Restore purchase</button>
+  <p style="text-align:center;font-family:'Sora';font-weight:800;font-size:19px" id="pro-price-line">Paid once at download — everything included.</p>
   <p class="small muted" id="pro-billing-note" style="text-align:center;margin-top:10px"></p>
 </section>
 
@@ -338,16 +331,16 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
 <section class="view" id="view-more">
   <h2 style="font-size:22px;margin:18px 0 2px">More</h2>
   <div class="statecard" id="more-pro-card">
-    <div class="big" id="more-pro-title">Free version</div>
-    <p class="muted small" id="more-pro-sub">Full diary free · Pro adds patterns + export, $0.99 once</p>
+    <div class="big" id="more-pro-title">Everything is included</div>
+    <p class="muted small" id="more-pro-sub">Patterns, trends and export — all included</p>
   </div>
   <div class="menu">
-    <button data-go="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Start here<span class="hint">What this app does, Free vs Pro, how to use it</span></span><span class="chev">›</span></button>
-    <button data-go="pro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>Pro &amp; unlock<span class="hint">Patterns, trends, export — $0.99 one time</span></span><span class="chev">›</span></button>
+    <button data-go="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Start here<span class="hint">What this app does and how to use it</span></span><span class="chev">›</span></button>
+    <button data-go="pro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>What&rsquo;s included<span class="hint">Patterns, trends, export — all included</span></span><span class="chev">›</span></button>
     <button data-go="lists"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></svg><span>My lists<span class="hint">Your own symptoms and quick-add foods</span></span><span class="chev">›</span></button>
     <button data-go="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>About &amp; privacy<span class="hint">Honest limits, your data</span></span><span class="chev">›</span></button>
   </div>
-  <div class="secttl">Export my diary (Pro)</div>
+  <div class="secttl">Export my diary</div>
   <div class="menu" style="margin-top:0">
     <button id="exp-csv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>Export as CSV<span class="hint">Spreadsheet file — handy for a clinician visit</span></span></button>
     <button id="exp-json"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>Export backup file<span class="hint">Full diary backup (JSON) that you keep</span></span></button>
@@ -355,7 +348,7 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
   <p class="small muted" id="exp-hint"></p>
   <div class="secttl">Danger zone</div>
   <button class="btn danger" id="erase-btn">Erase all diary data</button>
-  <p class="small muted" style="margin-top:8px">Deletes every entry and your custom lists from this phone. Your Pro unlock is kept. There is no undo and nothing is stored anywhere else.</p>
+  <p class="small muted" style="margin-top:8px">Deletes every entry and your custom lists from this phone. There is no undo and nothing is stored anywhere else.</p>
   <p class="tiny muted" style="text-align:center;margin-top:22px">TriggerDiary 1.0.0 · Made by Mergify Studios</p>
 </section>
 
@@ -380,12 +373,12 @@ table.corr .n{font-family:'Sora';font-weight:700;text-align:right}
   <button class="backbar" data-back><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg><span class="back-label">More</span></button>
   <h2 style="font-size:22px;margin:2px 0 4px">About &amp; privacy</h2>
   <div class="statecard" id="about-pro-card">
-    <div class="big" id="about-pro-title">Free version</div>
-    <p class="muted small">Your Pro state, honestly labelled.</p>
+    <div class="big" id="about-pro-title">Everything is included</div>
+    <p class="muted small">This is the full paid edition — nothing held back.</p>
   </div>
   <div class="card">
     <h3>What this app is — and is not</h3>
-    <p class="muted">TriggerDiary is a personal diary and a counting tool. It records what you ate, drank, took, and felt, and (with Pro) counts how often foods came before symptoms in your own log.</p>
+    <p class="muted">TriggerDiary is a personal diary and a counting tool. It records what you ate, drank, took, and felt, and counts how often foods came before symptoms in your own log.</p>
     <p class="muted" style="margin-top:8px">It is <b style="color:var(--text)">not</b> a medical device. It does not diagnose any condition, does not prove any food caused any symptom, and never gives medical advice, diet plans, or medication guidance. Patterns here are a starting point for a conversation — talk to a qualified clinician or dietitian about what you find, and about any symptoms that persist.</p>
   </div>
   <div class="card">
@@ -430,9 +423,9 @@ function saveJSON(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch
 let entries = loadJSON(LS.entries, []);
 let customSymptoms = loadJSON(LS.symptoms, []);
 let customFoods = loadJSON(LS.foods, []);
-let proPurchase = localStorage.getItem(LS.purchase) === '1';
+let proPurchase = true; /* UNLOCKED full edition (2026-12-24): paid-upfront build, entitlement pinned — no IAP exists in this app */
 const isPro = () => proPurchase;
-const proSource = () => proPurchase ? 'purchase' : 'free';
+const proSource = () => 'paid-upfront';
 function allSymptoms(){ return PRESET_SYMPTOMS.concat(customSymptoms); }
 function saveEntries(){ saveJSON(LS.entries, entries); }
 
@@ -508,8 +501,8 @@ $('#home-start').addEventListener('click', () => navTo('today', false));
 $('#home-pro').addEventListener('click', () => navTo('pro', true));
 function renderPill(){
   const p = $('#pro-pill');
-  p.textContent = isPro() ? 'PRO' : 'Free';
-  p.classList.toggle('pro', isPro());
+  p.textContent = 'FULL';
+  p.classList.toggle('pro', true);
 }
 
 /* ---------- today / timeline ---------- */
@@ -783,57 +776,32 @@ $('#pat-lock-pro').addEventListener('click', () => navTo('pro', true));
 
 /* ================= PRO / BILLING ================= */
 let billingState = { status: 'unknown', owned: false, price: null, debug: '' };
-window.__onBilling = function(raw){
-  try{
-    const st = JSON.parse(raw);
-    billingState = st;
-    if(st.owned && !proPurchase){ proPurchase = true; localStorage.setItem(LS.purchase, '1'); }
-    renderPro(); renderMore(); renderAbout(); renderPill();
-    if(curView === 'patterns') renderPatterns();
-  }catch(e){}
-};
-function billingInit(){
-  if(window.BillingBridge){
-    try{ window.__onBilling(BillingBridge.getState()); BillingBridge.refresh(); }catch(e){}
-  }
-}
+window.__onBilling = function(raw){ /* UNLOCKED full edition: no IAP; billing callbacks are inert. */ };
+function billingInit(){ /* UNLOCKED full edition: no billing surface. */ }
 function proStateText(){
-  if(proPurchase) return ['Pro — purchased', 'Unlocked with your one-time purchase. Thank you — no subscription, nothing renews.'];
-  return ['Free version', 'The full diary is free. Pro adds pattern-finding and export.'];
+  return ['Everything is included', 'Patterns, trends and export are all included in this paid edition — no in-app purchases, no subscription. Thank you.'];
 }
 function renderPro(){
   const [t, s] = proStateText();
   $('#pro-state-title').textContent = t;
   $('#pro-state-sub').textContent = s;
-  $('#pro-state-card').classList.toggle('pro', isPro());
-  const price = billingState.price || '$0.99';
-  $('#pro-price-line').textContent = isPro() ? 'Pro is unlocked on this phone.' : price + ' — one time. No subscription.';
-  $('#pro-buy').style.display = isPro() ? 'none' : '';
-  $('#pro-restore').style.display = isPro() && !proPurchase ? 'none' : '';
-  $('#pro-billing-note').textContent = !window.BillingBridge
-    ? 'Billing is not available in this preview build — nothing can be charged here.'
-    : (billingState.status === 'unavailable' ? 'App Store billing is unavailable right now — your diary keeps working; try again later.' : '');
+  $('#pro-state-card').classList.toggle('pro', true);
+  $('#pro-price-line').textContent = 'Paid once at download — everything included.';
+  $('#pro-billing-note').textContent = '';
 }
 function renderMore(){
   const [t, s] = proStateText();
   $('#more-pro-title').textContent = t;
-  $('#more-pro-sub').textContent = isPro() ? s : 'Full diary free · Pro adds patterns + export, $0.99 once';
+  $('#more-pro-sub').textContent = s;
   $('#more-pro-card').classList.toggle('pro', isPro());
-  $('#exp-hint').textContent = isPro() ? 'Files are saved to the app downloads folder on this phone.' : 'Export is part of Pro — tap an export and you will land on the Pro screen.';
+  $('#exp-hint').textContent = 'Files are saved to the app downloads folder on this phone.';
 }
 function renderAbout(){
   const [t] = proStateText();
   $('#about-pro-title').textContent = t;
   $('#about-pro-card').classList.toggle('pro', isPro());
 }
-$('#pro-buy').addEventListener('click', () => {
-  if(window.BillingBridge){ try{ BillingBridge.buy(); }catch(e){ toast('Billing is unavailable right now.'); } }
-  else toast('Billing is not available in this preview — nothing was charged.');
-});
-$('#pro-restore').addEventListener('click', () => {
-  if(window.BillingBridge){ try{ BillingBridge.restore(); toast('Checking your purchases…'); }catch(e){} }
-  else toast('Billing is not available in this preview — nothing to restore.');
-});
+/* UNLOCKED full edition: buy/restore buttons do not exist in this build. */
 
 /* ================= MORE: nav, export, erase ================= */
 $$('#view-more [data-go]').forEach(b => b.addEventListener('click', () => navTo(b.dataset.go, true)));
@@ -848,12 +816,7 @@ function downloadFile(name, text, type){
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
 }
 function csvCell(v){ v = String(v == null ? '' : v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
-function guardPro(){
-  if(isPro()) return true;
-  toast('That is a Pro feature — $0.99 once.');
-  navTo('pro', true);
-  return false;
-}
+function guardPro(){ return true; /* UNLOCKED full edition: nothing is gated. */ }
 $('#exp-csv').addEventListener('click', () => {
   if(!guardPro()) return;
   const rows = [['Date', 'Time', 'Type', 'Label', 'Foods', 'Symptom', 'Severity', 'Note']];

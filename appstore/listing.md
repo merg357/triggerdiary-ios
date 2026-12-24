@@ -1,12 +1,10 @@
-# TriggerDiary — App Store Connect listing pack (PREPARED, not submitted)
+# TriggerDiary — App Store Connect listing pack (paid-upfront copy, 2026-12-24)
 
-Copy mirrors the live Google Play listing for the same app (source:
-`/home/hatch/workspace/google-play-apps/food-symptom-diary/release/listing/listing-text.md`),
-with store wording adapted for the App Store. Pricing parity verified
-2026-12-13 from the shipped core + BUILD-RECORD.md: FREE (the complete
-diary — meals / drinks / meds / symptoms / notes, day-by-day timeline,
-full edit/delete) + $0.99 `pro_unlock` (Patterns correlation, 30-day
-trends, CSV/JSON export), one time, no subscription.
+Copy mirrors the live Google Play listing for the same app, with store
+wording adapted for the App Store. Pricing verified 2026-12-24 from the
+shipped UNLOCKED core: $0.99 PAID-UPFRONT — every feature included
+(full diary, trigger patterns, 30-day trends, CSV export and backup).
+NO in-app purchases.
 
 ## Identity
 - **Name:** `TriggerDiary: Food Diary` (24 — exact Play title parity)
@@ -14,7 +12,7 @@ trends, CSV/JSON export), one time, no subscription.
 - **Bundle ID:** com.mergifystudios.triggerdiary
 - **SKU:** triggerdiary-ios
 - **Categories:** Health & Fitness (primary) — Play: Health & Fitness
-- **Price:** Free app + one $0.99 non-consumable IAP `pro_unlock` (StoreKit product `triggerdiary_pro_unlock`, submitted with the version; paywall screenshot in the review pack). No subscriptions.
+- **Price:** $0.99 paid download. No IAP, no subscriptions, no ads.
 - **Age rating:** expected 4+ (questionnaire at submission; no objectionable content).
 
 ## Promotional text (170 chars)
@@ -28,7 +26,7 @@ people with IBS and food intolerances spot which foods tend to come
 before their symptoms — without a subscription, an account, or a food
 database getting in the way.
 
-THE DIARY (free, in full, forever)
+THE DIARY
 • Log meals, drinks, medication, symptoms, and notes in seconds —
   each food as its own item
 • Every symptom gets a severity from 1 to 5 and the time it actually
@@ -37,7 +35,7 @@ THE DIARY (free, in full, forever)
   kitchen, not a database
 • Day-by-day timeline; tap anything to fix it
 
-PATTERNS (Pro — $0.99, one time)
+PATTERNS
 • Trigger patterns: every food lined up against every symptom over
   6, 12, or 24-hour windows — how often you logged it, how often a
   symptom followed, the share
@@ -46,16 +44,24 @@ PATTERNS (Pro — $0.99, one time)
 • Export your whole diary as CSV for a clinician visit, plus a
   backup file you keep
 
-Subscription diaries charge rent for exactly this analysis. Here it
-costs $0.99, once. No renewal. No trial that converts. No account.
-The app works fully offline — your health diary lives on your phone,
-and the only way it leaves is an export you tap yourself.
+ONE PRICE, EVERYTHING INCLUDED
+TriggerDiary is a paid app, bought once at download for $0.99. Every
+feature is unlocked from the first open — the full diary, the pattern
+analysis and the export. There are no in-app purchases, no
+subscription, no renewal, and no trial that converts. The app works
+fully offline — your health diary lives on your phone, and the only
+way it leaves is an export you tap yourself.
 
 Honest limits: TriggerDiary counts what came before what in your own
 log. That is pattern-spotting, not a diagnosis — it cannot prove a
 food caused a symptom, and it never gives medical advice. Take your
 patterns to a qualified clinician or dietitian, and talk to one about
 any symptoms that persist.
+
+Made by Mergify Studios — small, focused tools that respect the people
+who use them.
+
+Questions: support@mergifystudios.com
 
 ## Keywords (100 chars)
 food diary,symptom tracker,ibs,food intolerance,meal log,trigger tracker,food journal
@@ -72,8 +78,8 @@ Collected" at submission.
 
 ## App Review Information
 - **Sign-in required:** No.
-- **Notes:** see the app's BUILD-RECORD-IOS.md for the bridge surface and
-  the iOS cuts applied to the core (promo-code entry removed on iOS per
-  the fleet ruling; the diary itself is never paywalled; Pro is the
-  $0.99 non-consumable `pro_unlock`). Log-only discipline: the app does
-  not diagnose, does not prove cause, and never gives medical advice.
+- **Notes:** Paid-upfront build — no paywall, no IAP, nothing held back;
+  patterns, trends and export are all unlocked. The app is a personal
+  diary and counting tool: it does not diagnose, prove causation, or
+  give medical advice (stated in the app and the listing). Fully
+  offline; data never leaves the device except a user-tapped export.
